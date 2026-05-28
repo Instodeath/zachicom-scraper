@@ -1,0 +1,816 @@
+city,state_abbr
+Birmingham,AL
+Huntsville,AL
+Mobile,AL
+Montgomery,AL
+Tuscaloosa,AL
+Hoover,AL
+Auburn,AL
+Dothan,AL
+Decatur,AL
+Madison,AL
+Florence,AL
+Phenix City,AL
+Anchorage,AK
+Fairbanks,AK
+Juneau,AK
+Sitka,AK
+Ketchikan,AK
+Phoenix,AZ
+Tucson,AZ
+Mesa,AZ
+Chandler,AZ
+Scottsdale,AZ
+Glendale,AZ
+Gilbert,AZ
+Tempe,AZ
+Peoria,AZ
+Surprise,AZ
+Yuma,AZ
+Avondale,AZ
+Goodyear,AZ
+Flagstaff,AZ
+Buckeye,AZ
+Casa Grande,AZ
+Lake Havasu City,AZ
+Maricopa,AZ
+Prescott,AZ
+Little Rock,AR
+Fort Smith,AR
+Fayetteville,AR
+Springdale,AR
+Jonesboro,AR
+North Little Rock,AR
+Conway,AR
+Rogers,AR
+Bentonville,AR
+Pine Bluff,AR
+Los Angeles,CA
+San Diego,CA
+San Jose,CA
+San Francisco,CA
+Fresno,CA
+Sacramento,CA
+Long Beach,CA
+Oakland,CA
+Bakersfield,CA
+Anaheim,CA
+Santa Ana,CA
+Riverside,CA
+Stockton,CA
+Chula Vista,CA
+Irvine,CA
+Fremont,CA
+San Bernardino,CA
+Modesto,CA
+Fontana,CA
+Moreno Valley,CA
+Glendale,CA
+Huntington Beach,CA
+Santa Clarita,CA
+Garden Grove,CA
+Oceanside,CA
+Rancho Cucamonga,CA
+Corona,CA
+Lancaster,CA
+Pomona,CA
+Palmdale,CA
+Escondido,CA
+Sunnyvale,CA
+Hayward,CA
+Salinas,CA
+Pasadena,CA
+Torrance,CA
+Visalia,CA
+Orange,CA
+Fullerton,CA
+Roseville,CA
+Elk Grove,CA
+Concord,CA
+Victorville,CA
+Thousand Oaks,CA
+Simi Valley,CA
+Murrieta,CA
+Vallejo,CA
+Costa Mesa,CA
+Carlsbad,CA
+Santa Rosa,CA
+Denver,CO
+Colorado Springs,CO
+Aurora,CO
+Fort Collins,CO
+Lakewood,CO
+Thornton,CO
+Arvada,CO
+Westminster,CO
+Pueblo,CO
+Centennial,CO
+Boulder,CO
+Highlands Ranch,CO
+Greeley,CO
+Longmont,CO
+Loveland,CO
+Broomfield,CO
+Castle Rock,CO
+Commerce City,CO
+Parker,CO
+Northglenn,CO
+Bridgeport,CT
+New Haven,CT
+Hartford,CT
+Stamford,CT
+Waterbury,CT
+Norwalk,CT
+Danbury,CT
+New Britain,CT
+Meriden,CT
+Greenwich,CT
+Fairfield,CT
+Hamden,CT
+Wilmington,DE
+Dover,DE
+Newark,DE
+Middletown,DE
+Smyrna,DE
+Jacksonville,FL
+Miami,FL
+Tampa,FL
+Orlando,FL
+St. Petersburg,FL
+Hialeah,FL
+Port St. Lucie,FL
+Tallahassee,FL
+Cape Coral,FL
+Fort Lauderdale,FL
+Pembroke Pines,FL
+Hollywood,FL
+Gainesville,FL
+Miramar,FL
+Coral Springs,FL
+Clearwater,FL
+Palm Bay,FL
+West Palm Beach,FL
+Lakeland,FL
+Pompano Beach,FL
+Davie,FL
+Miami Gardens,FL
+Boca Raton,FL
+Deltona,FL
+Plantation,FL
+Sunrise,FL
+North Port,FL
+Fort Myers,FL
+Melbourne,FL
+Palm Beach Gardens,FL
+Deerfield Beach,FL
+Boynton Beach,FL
+Lehigh Acres,FL
+Daytona Beach,FL
+Kissimmee,FL
+Largo,FL
+Homestead,FL
+Ocala,FL
+Pensacola,FL
+Port Orange,FL
+Sanford,FL
+Gainesville,FL
+Spring Hill,FL
+Brandon,FL
+Sarasota,FL
+Naples,FL
+St. Augustine,FL
+Bradenton,FL
+Lake Worth,FL
+Doral,FL
+Atlanta,GA
+Columbus,GA
+Augusta,GA
+Savannah,GA
+Athens,GA
+Sandy Springs,GA
+Roswell,GA
+Macon,GA
+Johns Creek,GA
+Albany,GA
+Warner Robins,GA
+Alpharetta,GA
+Marietta,GA
+Smyrna,GA
+Valdosta,GA
+Brookhaven,GA
+Peachtree City,GA
+Dalton,GA
+Gainesville,GA
+Kennesaw,GA
+Honolulu,HI
+Pearl City,HI
+Hilo,HI
+Kailua,HI
+Waipahu,HI
+Boise,ID
+Nampa,ID
+Meridian,ID
+Idaho Falls,ID
+Pocatello,ID
+Caldwell,ID
+Coeur d'Alene,ID
+Twin Falls,ID
+Lewiston,ID
+Chicago,IL
+Aurora,IL
+Joliet,IL
+Naperville,IL
+Rockford,IL
+Springfield,IL
+Elgin,IL
+Peoria,IL
+Champaign,IL
+Waukegan,IL
+Cicero,IL
+Bloomington,IL
+Arlington Heights,IL
+Evanston,IL
+Decatur,IL
+Schaumburg,IL
+Bolingbrook,IL
+Palatine,IL
+Skokie,IL
+Des Plaines,IL
+Orland Park,IL
+Tinley Park,IL
+Oak Lawn,IL
+Berwyn,IL
+Mount Prospect,IL
+Normal,IL
+Wheaton,IL
+Hoffman Estates,IL
+Oak Park,IL
+Downers Grove,IL
+Elgin,IL
+Moline,IL
+Peoria,IL
+Waukegan,IL
+Indianapolis,IN
+Fort Wayne,IN
+Evansville,IN
+South Bend,IN
+Carmel,IN
+Fishers,IN
+Bloomington,IN
+Hammond,IN
+Gary,IN
+Muncie,IN
+Lafayette,IN
+Terre Haute,IN
+Noblesville,IN
+Anderson,IN
+Greenwood,IN
+Westfield,IN
+Kokomo,IN
+Des Moines,IA
+Cedar Rapids,IA
+Davenport,IA
+Sioux City,IA
+Iowa City,IA
+Waterloo,IA
+Council Bluffs,IA
+Ames,IA
+West Des Moines,IA
+Dubuque,IA
+Ankeny,IA
+Wichita,KS
+Overland Park,KS
+Kansas City,KS
+Topeka,KS
+Olathe,KS
+Lawrence,KS
+Shawnee,KS
+Manhattan,KS
+Lenexa,KS
+Salina,KS
+Hutchinson,KS
+Louisville,KY
+Lexington,KY
+Bowling Green,KY
+Owensboro,KY
+Covington,KY
+Hopkinsville,KY
+Richmond,KY
+Florence,KY
+Georgetown,KY
+Henderson,KY
+New Orleans,LA
+Baton Rouge,LA
+Shreveport,LA
+Metairie,LA
+Lafayette,LA
+Lake Charles,LA
+Kenner,LA
+Bossier City,LA
+Monroe,LA
+Alexandria,LA
+Portland,ME
+Lewiston,ME
+Bangor,ME
+South Portland,ME
+Auburn,ME
+Biddeford,ME
+Baltimore,MD
+Columbia,MD
+Germantown,MD
+Silver Spring,MD
+Waldorf,MD
+Frederick,MD
+Ellicott City,MD
+Glen Burnie,MD
+Dundalk,MD
+Rockville,MD
+Bethesda,MD
+Gaithersburg,MD
+Hagerstown,MD
+Annapolis,MD
+Bowie,MD
+Towson,MD
+Boston,MA
+Worcester,MA
+Springfield,MA
+Lowell,MA
+Cambridge,MA
+New Bedford,MA
+Brockton,MA
+Quincy,MA
+Lynn,MA
+Fall River,MA
+Newton,MA
+Lawrence,MA
+Somerville,MA
+Framingham,MA
+Haverhill,MA
+Waltham,MA
+Malden,MA
+Brookline,MA
+Plymouth,MA
+Medford,MA
+Detroit,MI
+Grand Rapids,MI
+Warren,MI
+Sterling Heights,MI
+Ann Arbor,MI
+Lansing,MI
+Flint,MI
+Dearborn,MI
+Livonia,MI
+Westland,MI
+Troy,MI
+Farmington Hills,MI
+Kalamazoo,MI
+Wyoming,MI
+Southfield,MI
+Waterford,MI
+Rochester Hills,MI
+West Bloomfield,MI
+Taylor,MI
+St. Clair Shores,MI
+Pontiac,MI
+Dearborn Heights,MI
+Royal Oak,MI
+Novi,MI
+Saginaw,MI
+Inkster,MI
+Clinton Township,MI
+Roseville,MI
+East Lansing,MI
+Minneapolis,MN
+Saint Paul,MN
+Rochester,MN
+Duluth,MN
+Bloomington,MN
+Brooklyn Park,MN
+Plymouth,MN
+Lakeville,MN
+Maple Grove,MN
+Woodbury,MN
+St. Cloud,MN
+Eagan,MN
+Eden Prairie,MN
+Coon Rapids,MN
+Burnsville,MN
+Apple Valley,MN
+Edina,MN
+St. Louis Park,MN
+Minnetonka,MN
+Blaine,MN
+Jackson,MS
+Gulfport,MS
+Southaven,MS
+Hattiesburg,MS
+Biloxi,MS
+Meridian,MS
+Tupelo,MS
+Greenville,MS
+Olive Branch,MS
+Horn Lake,MS
+Kansas City,MO
+St. Louis,MO
+Springfield,MO
+Independence,MO
+Columbia,MO
+Lee's Summit,MO
+O'Fallon,MO
+St. Joseph,MO
+St. Charles,MO
+Blue Springs,MO
+Joplin,MO
+Chesterfield,MO
+Jefferson City,MO
+Cape Girardeau,MO
+Florissant,MO
+Billings,MT
+Missoula,MT
+Great Falls,MT
+Bozeman,MT
+Butte,MT
+Helena,MT
+Kalispell,MT
+Omaha,NE
+Lincoln,NE
+Bellevue,NE
+Grand Island,NE
+Kearney,NE
+Fremont,NE
+Norfolk,NE
+Las Vegas,NV
+Henderson,NV
+Reno,NV
+North Las Vegas,NV
+Sparks,NV
+Carson City,NV
+Fernley,NV
+Elko,NV
+Manchester,NH
+Nashua,NH
+Concord,NH
+Derry,NH
+Dover,NH
+Rochester,NH
+Salem,NH
+Merrimack,NH
+Newark,NJ
+Jersey City,NJ
+Paterson,NJ
+Elizabeth,NJ
+Lakewood,NJ
+Edison,NJ
+Woodbridge,NJ
+Toms River,NJ
+Hamilton,NJ
+Trenton,NJ
+Clifton,NJ
+Cherry Hill,NJ
+Passaic,NJ
+Union City,NJ
+Franklin Township,NJ
+Old Bridge,NJ
+Middletown,NJ
+Bayonne,NJ
+East Orange,NJ
+Gloucester,NJ
+North Bergen,NJ
+Albuquerque,NM
+Las Cruces,NM
+Rio Rancho,NM
+Santa Fe,NM
+Roswell,NM
+Farmington,NM
+Clovis,NM
+Hobbs,NM
+New York,NY
+Buffalo,NY
+Rochester,NY
+Yonkers,NY
+Syracuse,NY
+Albany,NY
+New Rochelle,NY
+Mount Vernon,NY
+Schenectady,NY
+Utica,NY
+White Plains,NY
+Troy,NY
+Niagara Falls,NY
+Binghamton,NY
+Freeport,NY
+Valley Stream,NY
+Long Beach,NY
+Spring Valley,NY
+Hempstead,NY
+Brookhaven,NY
+Islip,NY
+Oyster Bay,NY
+Smithtown,NY
+Huntington,NY
+Charlotte,NC
+Raleigh,NC
+Greensboro,NC
+Durham,NC
+Winston-Salem,NC
+Fayetteville,NC
+Cary,NC
+Wilmington,NC
+High Point,NC
+Concord,NC
+Greenville,NC
+Asheville,NC
+Gastonia,NC
+Jacksonville,NC
+Chapel Hill,NC
+Rocky Mount,NC
+Burlington,NC
+Huntersville,NC
+Wilson,NC
+Kannapolis,NC
+Apex,NC
+Hickory,NC
+Wake Forest,NC
+Fargo,ND
+Bismarck,ND
+Grand Forks,ND
+Minot,ND
+West Fargo,ND
+Columbus,OH
+Cleveland,OH
+Cincinnati,OH
+Toledo,OH
+Akron,OH
+Dayton,OH
+Parma,OH
+Canton,OH
+Youngstown,OH
+Lorain,OH
+Hamilton,OH
+Springfield,OH
+Kettering,OH
+Elyria,OH
+Lakewood,OH
+Cuyahoga Falls,OH
+Euclid,OH
+Middletown,OH
+Newark,OH
+Mansfield,OH
+Dublin,OH
+Beavercreek,OH
+Strongsville,OH
+Fairfield,OH
+Mentor,OH
+Cleveland Heights,OH
+Delaware,OH
+Westerville,OH
+Grove City,OH
+Zanesville,OH
+Oklahoma City,OK
+Tulsa,OK
+Norman,OK
+Broken Arrow,OK
+Lawton,OK
+Edmond,OK
+Moore,OK
+Midwest City,OK
+Enid,OK
+Stillwater,OK
+Muskogee,OK
+Portland,OR
+Eugene,OR
+Salem,OR
+Gresham,OR
+Hillsboro,OR
+Beaverton,OR
+Bend,OR
+Medford,OR
+Springfield,OR
+Corvallis,OR
+Albany,OR
+Tigard,OR
+Lake Oswego,OR
+Keizer,OR
+Grants Pass,OR
+Oregon City,OR
+Philadelphia,PA
+Pittsburgh,PA
+Allentown,PA
+Erie,PA
+Reading,PA
+Scranton,PA
+Bethlehem,PA
+Lancaster,PA
+Harrisburg,PA
+Altoona,PA
+York,PA
+Wilkes-Barre,PA
+Chester,PA
+Norristown,PA
+State College,PA
+Bethel Park,PA
+Monroeville,PA
+Bensalem,PA
+Lower Merion,PA
+Abington,PA
+Providence,RI
+Cranston,RI
+Warwick,RI
+Pawtucket,RI
+East Providence,RI
+Woonsocket,RI
+Columbia,SC
+Charleston,SC
+North Charleston,SC
+Mount Pleasant,SC
+Rock Hill,SC
+Greenville,SC
+Summerville,SC
+Goose Creek,SC
+Hilton Head Island,SC
+Sumter,SC
+Florence,SC
+Spartanburg,SC
+Myrtle Beach,SC
+Bluffton,SC
+Anderson,SC
+Sioux Falls,SD
+Rapid City,SD
+Aberdeen,SD
+Brookings,SD
+Watertown,SD
+Nashville,TN
+Memphis,TN
+Knoxville,TN
+Chattanooga,TN
+Clarksville,TN
+Murfreesboro,TN
+Franklin,TN
+Jackson,TN
+Johnson City,TN
+Bartlett,TN
+Hendersonville,TN
+Kingsport,TN
+Collierville,TN
+Smyrna,TN
+Cleveland,TN
+Brentwood,TN
+Germantown,TN
+Spring Hill,TN
+Columbia,TN
+Houston,TX
+San Antonio,TX
+Dallas,TX
+Austin,TX
+Fort Worth,TX
+El Paso,TX
+Arlington,TX
+Corpus Christi,TX
+Plano,TX
+Laredo,TX
+Lubbock,TX
+Garland,TX
+Irving,TX
+Amarillo,TX
+Grand Prairie,TX
+Brownsville,TX
+McKinney,TX
+Frisco,TX
+Pasadena,TX
+Mesquite,TX
+Killeen,TX
+McAllen,TX
+Waco,TX
+Denton,TX
+Carrollton,TX
+Midland,TX
+Pearland,TX
+Beaumont,TX
+Round Rock,TX
+Abilene,TX
+Odessa,TX
+Richardson,TX
+Sugar Land,TX
+The Woodlands,TX
+Lewisville,TX
+Tyler,TX
+League City,TX
+Allen,TX
+College Station,TX
+Edinburg,TX
+San Angelo,TX
+Mission,TX
+Wichita Falls,TX
+Pharr,TX
+Longview,TX
+Baytown,TX
+Conroe,TX
+Cedar Park,TX
+Flower Mound,TX
+Coppell,TX
+Georgetown,TX
+New Braunfels,TX
+Pflugerville,TX
+Rowlett,TX
+Mansfield,TX
+San Marcos,TX
+Leander,TX
+Euless,TX
+Katy,TX
+Missouri City,TX
+Kyle,TX
+Waxahachie,TX
+Salt Lake City,UT
+West Valley City,UT
+Provo,UT
+West Jordan,UT
+Orem,UT
+Sandy,UT
+Ogden,UT
+St. George,UT
+Layton,UT
+South Jordan,UT
+Lehi,UT
+Millcreek,UT
+Taylorsville,UT
+Logan,UT
+Murray,UT
+Draper,UT
+Herriman,UT
+Eagle Mountain,UT
+Burlington,VT
+Essex,VT
+South Burlington,VT
+Colchester,VT
+Rutland,VT
+Virginia Beach,VA
+Norfolk,VA
+Chesapeake,VA
+Richmond,VA
+Newport News,VA
+Alexandria,VA
+Hampton,VA
+Roanoke,VA
+Portsmouth,VA
+Suffolk,VA
+Lynchburg,VA
+Harrisonburg,VA
+Leesburg,VA
+Charlottesville,VA
+Blacksburg,VA
+Manassas,VA
+Danville,VA
+Sterling,VA
+Woodbridge,VA
+Centreville,VA
+Seattle,WA
+Spokane,WA
+Tacoma,WA
+Vancouver,WA
+Bellevue,WA
+Kent,WA
+Everett,WA
+Renton,WA
+Spokane Valley,WA
+Federal Way,WA
+Kirkland,WA
+Bellingham,WA
+Kennewick,WA
+Yakima,WA
+Redmond,WA
+Marysville,WA
+Pasco,WA
+Sammamish,WA
+Richland,WA
+Shoreline,WA
+Lakewood,WA
+Burien,WA
+Charleston,WV
+Huntington,WV
+Parkersburg,WV
+Morgantown,WV
+Wheeling,WV
+Milwaukee,WI
+Madison,WI
+Green Bay,WI
+Kenosha,WI
+Racine,WI
+Appleton,WI
+Waukesha,WI
+Oshkosh,WI
+Eau Claire,WI
+Janesville,WI
+West Allis,WI
+La Crosse,WI
+Sheboygan,WI
+Wauwatosa,WI
+Fond du Lac,WI
+New Berlin,WI
+Wausau,WI
+Brookfield,WI
+Beloit,WI
+Cheyenne,WY
+Casper,WY
+Laramie,WY
+Gillette,WY
+Rock Springs,WY

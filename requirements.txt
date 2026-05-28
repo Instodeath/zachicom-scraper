@@ -1,0 +1,9 @@
+# Zachicom Lead Scraper — Python 3.12+ required
+scrapegraphai @ git+https://github.com/ScrapeGraphAI/Scrapegraph-ai.git
+playwright
+openpyxl
+python-dotenv
+requests
+schedule
+langchain-ollama
+flask
