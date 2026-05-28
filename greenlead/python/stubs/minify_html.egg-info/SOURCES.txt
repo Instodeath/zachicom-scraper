@@ -1,0 +1,6 @@
+pyproject.toml
+minify_html/__init__.py
+minify_html.egg-info/PKG-INFO
+minify_html.egg-info/SOURCES.txt
+minify_html.egg-info/dependency_links.txt
+minify_html.egg-info/top_level.txt

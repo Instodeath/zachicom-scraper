@@ -1,0 +1,42 @@
+{
+  "name": "landscaping-lead-scraper",
+  "version": "1.0.0",
+  "description": "Local lead scraper for landscaping automation sales",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev-single.js",
+    "dev:split": "concurrently \"npm run server\" \"npm run client\"",
+    "dev:server": "node server/index.js",
+    "server": "node server/index.js",
+    "client": "node scripts/dev-client.js",
+    "build": "node scripts/build-client.js",
+    "start": "npm run build && node server/index.js",
+    "verify": "npm run build && node scripts/verify-integration.js",
+    "reinstall": "node scripts/reinstall-deps.js",
+    "kill-port": "node scripts/kill-port.js",
+    "setup:python": "node scripts/setup-python.js",
+    "fix:python": "node scripts/setup-python-minimal.js",
+    "setup:python:full": "node scripts/setup-python.js",
+    "setup:python:unix": "python3 -m venv .venv && .venv/bin/pip install -e python/stubs && .venv/bin/pip install -r requirements.txt && .venv/bin/playwright install chromium",
+    "setup:google-docs": "node scripts/setup-google-docs.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "googleapis": "^144.0.0",
+    "scrapegraph-js": "^2.2.0",
+    "uuid": "^11.0.5",
+    "zipcodes": "^8.0.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "esbuild": "^0.25.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}
